@@ -1,0 +1,27 @@
+{
+  "name": "github-agent",
+  "version": "0.1.0",
+  "description": "Desktop agent that completes GitHub issues autonomously via a local LLM, then asks you to approve/deny.",
+  "main": "dist/main.js",
+  "author": "you",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron-forge start",
+    "build": "tsc -p tsconfig.json && electron-forge make",
+    "lint": "eslint . --ext .ts",
+    "test:unit": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.4.0",
+    "@electron-forge/plugin-local-electron": "^7.4.0",
+    "@electron-forge/plugin-vite": "^7.4.0",
+    "@types/node": "^20.19.43",
+    "electron": "^32.0.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.1",
+    "open": "^10.0.0",
+    "semver": "^7.6.0"
+  }
+}

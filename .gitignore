@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+out/
+*.dmg
+*.zip
+build/
+
+# Electron Forge cache
+forge.config.js.cache
+
+# App data / secrets (PAT stored here at runtime)
+*.appdata/
+config.json
+userData/
+
+# OS / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.tsbuildinfo
