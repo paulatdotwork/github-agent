@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>GitHub Agent</title>
+  <script type="module" crossorigin src="./assets/index-Dq5_0_8q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DWk_8czD.css">
+</head>
+<body>
+  <header>
+    <h1>GitHub Agent</h1>
+    <nav>
+      <button id="tab-tasks" class="active">Tasks</button>
+      <button id="tab-settings">Settings</button>
+    </nav>
+  </header>
+
+  <section id="view-tasks" class="view">
+    <div class="toolbar">
+      <button id="btn-refresh">Refresh assigned issues</button>
+      <span id="status-dot" class="dot"></span>
+    </div>
+    <div id="tasks" class="tasks"></div>
+    <div id="logs" class="logs"></div>
+  </section>
+
+  <section id="view-settings" class="view hidden">
+    <h2>Settings</h2>
+    <label>GitHub Personal Access Token
+      <input id="cfg-token" type="password" placeholder="ghp_..." />
+    </label>
+    <label>Default repo (owner/name)
+      <input id="cfg-repo" type="text" placeholder="nousresearch/hermes" />
+    </label>
+    <label>LLM Base URL
+      <input id="cfg-base" type="text" value="http://127.0.0.1:8080/v1" />
+    </label>
+    <label>LLM Model
+      <input id="cfg-model" type="text" value="local" />
+    </label>
+    <label>Worktree root (sandbox clones)
+      <input id="cfg-worktree" type="text" />
+    </label>
+    <label class="row">
+      <input id="cfg-autopr" type="checkbox" checked />
+      <span>Automatically open a PR when the agent finishes</span>
+    </label>
+    <label class="row">
+      <input id="cfg-autowork" type="checkbox" checked />
+      <span>Auto-work new issues found during refresh</span>
+    </label>
+    <label>Refresh interval (minutes)
+      <input id="cfg-refresh" type="number" min="1" value="30" />
+    </label>
+    <button id="btn-save">Save</button>
+    <p id="settings-msg"></p>
+  </section>
+
+</body>
+</html>
